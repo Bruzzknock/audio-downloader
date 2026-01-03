@@ -1,0 +1,4 @@
+# Ignore generated audio downloads
+output/
+venv/
+.venv/
